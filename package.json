@@ -1,8 +1,30 @@
 {
 	"name": "pi-roam-diff-support",
 	"version": "0.1.0",
-	"private": true,
+	"license": "MIT",
+	"description": "Show GitHub-style unified diffs in Pi Roam chat replies.",
 	"type": "module",
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/rolandkakonyi/pi-roam-diff-support.git"
+	},
+	"bugs": { "url": "https://github.com/rolandkakonyi/pi-roam-diff-support/issues" },
+	"homepage": "https://github.com/rolandkakonyi/pi-roam-diff-support#readme",
+	"keywords": ["pi-roam", "pi-roam-plugin", "git-diff", "unified-diff", "markdown"],
+	"files": [
+		"plugin.json",
+		"plugin.ts",
+		"web.tsx",
+		"diff.ts",
+		"diff.css",
+		"tsconfig.json",
+		"CHANGELOG.md",
+		"SECURITY.md"
+	],
+	"publishConfig": {
+		"access": "public",
+		"registry": "https://registry.npmjs.org/"
+	},
 	"engines": { "node": ">=26.15.1" },
 	"scripts": {
 		"check": "tsc -p . && pi-roam plugin check .",

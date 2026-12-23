@@ -1,22 +1,31 @@
 # Pi Roam Diff Support
 
+[![CI](https://github.com/rolandkakonyi/pi-roam-diff-support/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rolandkakonyi/pi-roam-diff-support/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/rolandkakonyi/pi-roam-diff-support/blob/main/LICENSE)
+
 Read GitHub-style unified diffs directly in Pi Roam chat replies. Added lines
 have a green background, removed lines have a red one, and blue hunk headers
 reset the old and new line numbers. File headers are gray. Scroll sideways to
 read long lines. The gutter is visual only: copying keeps the original patch.
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="screenshots/dark.png">
-  <img src="screenshots/light.png" alt="A unified patch with two line-number columns and a short replacement without numbers">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rolandkakonyi/pi-roam-diff-support/main/screenshots/dark.png">
+  <img src="https://raw.githubusercontent.com/rolandkakonyi/pi-roam-diff-support/main/screenshots/light.png" alt="A unified patch with two line-number columns and a short replacement without numbers">
 </picture>
 
 ## Install
 
-In **Plugins**, add `git:github.com/rolandkakonyi/pi-roam-diff-support`, or run:
+Requires Pi Roam 1.10 or later in the 1.x series with the transcript enabled.
+In **Plugins → Add plugin**, add `git:github.com/rolandkakonyi/pi-roam-diff-support`, or run:
 
 ```sh
 pi-roam plugin install git:github.com/rolandkakonyi/pi-roam-diff-support
 ```
+
+Once published on npm, you can instead install `npm:pi-roam-diff-support`.
+Use only one source at a time. Turn the plugin off to restore plain code blocks.
+
+## Try it
 
 Ask for a fenced unified diff, or just a short replacement like this:
 
@@ -38,11 +47,7 @@ Changes view is modified.
 
 ## Development
 
-Use Node.js 26.15.1 or later. The browser test uses an isolated Pi Roam
-server, Chromium and a scripted model.
+See [Contributing](https://github.com/rolandkakonyi/pi-roam-diff-support/blob/main/CONTRIBUTING.md)
+for local setup and tests. [Report vulnerabilities privately](https://github.com/rolandkakonyi/pi-roam-diff-support/security/advisories/new).
 
-```sh
-npm ci --ignore-scripts
-npm run check
-CHROMIUM_BIN=/path/to/chromium npm test
-```
+[Changelog](https://github.com/rolandkakonyi/pi-roam-diff-support/blob/main/CHANGELOG.md) · [MIT license](https://github.com/rolandkakonyi/pi-roam-diff-support/blob/main/LICENSE)
