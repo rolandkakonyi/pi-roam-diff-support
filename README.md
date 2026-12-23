@@ -1,6 +1,7 @@
 # Pi Roam Diff Support
 
 [![CI](https://github.com/rolandkakonyi/pi-roam-diff-support/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/rolandkakonyi/pi-roam-diff-support/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/pi-roam-diff-support.svg)](https://www.npmjs.com/package/pi-roam-diff-support)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/rolandkakonyi/pi-roam-diff-support/blob/main/LICENSE)
 
 Read GitHub-style unified diffs directly in Pi Roam chat replies. Added lines
@@ -16,14 +17,18 @@ read long lines. The gutter is visual only: copying keeps the original patch.
 ## Install
 
 Requires Pi Roam 1.10 or later in the 1.x series with the transcript enabled.
-In **Plugins → Add plugin**, add `git:github.com/rolandkakonyi/pi-roam-diff-support`, or run:
+
+In **Plugins → Add plugin**, paste `npm:pi-roam-diff-support` to install the
+[latest release from npm](https://www.npmjs.com/package/pi-roam-diff-support).
+Or run:
 
 ```sh
-pi-roam plugin install git:github.com/rolandkakonyi/pi-roam-diff-support
+pi-roam plugin install npm:pi-roam-diff-support
 ```
 
-Once published on npm, you can instead install `npm:pi-roam-diff-support`.
-Use only one source at a time. Turn the plugin off to restore plain code blocks.
+To follow the development branch instead, use
+`git:github.com/rolandkakonyi/pi-roam-diff-support@main`. Use only one source
+at a time. Turn the plugin off to restore plain code blocks.
 
 ## Try it
 
