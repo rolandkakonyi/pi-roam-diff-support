@@ -1,7 +1,7 @@
 {
 	"$schema": "https://pi.dev/schemas/pi-roam-plugin.schema.json",
 	"name": "rolandk.diffs",
-	"version": "0.1.0",
+	"version": "0.1.1",
 	"title": "Pi Roam Diff Support",
 	"description": "Show GitHub-style unified diffs in Pi Roam chat replies.",
 	"requires": ["pi.transcript"]
